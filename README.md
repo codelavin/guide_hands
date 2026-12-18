@@ -2,9 +2,9 @@
 
 ## 背景：AI 时代的极简交互 / Background: Minimal Interaction in the AI Era
 
-AI 时代，MR（混合现实）把用户带进没有屏幕、没有鼠标、没有键盘的沉浸内容里。手势越少、越简单，系统响应就越流畅——低学习成本的手势降低认知负担、加快识别速度，让体验一气呵成：一只手、几根手指，即刻操控。
+In the AI era, MR (Mixed Reality) immerses users in content where screens, mice and keyboards no longer exist. The fewer gestures a user has to learn, the more fluently the system responds. Simple, low-count hand poses reduce cognitive load, speed up recognition, and keep the experience flowing - one hand, a few fingers, instant control.
 
-本参考只介绍 **两个手势**，各对应一个清晰的交互概念：**空间坐标**，以及**角度与 90 度内百分百操作**。
+This reference introduces exactly **two gestures**, each mapping to one clear interaction concept: **spatial coordinates** and **angles with 100% operation within 90°**.
 
 ---
 
@@ -12,15 +12,15 @@ AI 时代，MR（混合现实）把用户带进没有屏幕、没有鼠标、没
 
 ![guide_hands_01](guide_hands_01_xyz.png)
 
-一只自然张开的手，本身就是一套 **3 轴坐标系**：
+A single hand forms a natural **3-axis coordinate system**:
 
-| 手指 | 坐标轴 | 颜色 |
-|------|--------|------|
-| 大拇指 | **Z** 轴 | 蓝 |
-| 食指 | **Y** 轴 | 绿 |
-| 中指 | **X** 轴 | 红 |
+| Finger | Axis | Color |
+|--------|------|-------|
+| Thumb (大拇指) | **Z** axis | Blue |
+| Index finger (食指) | **Y** axis | Green |
+| Middle finger (中指) | **X** axis | Red |
 
-**为什么好用**：三根手指即编码完整 3D 空间。AI 把手读作"一个原点 + 三个方向"，用户无需任何控制器即可在 MR 中指点、放置、拖拽、旋转物体——手势本身就是坐标系。
+**Why it works:** three fingers already encode full 3D space. The AI reads the hand as an origin plus three directions, so users can point, place, drag and rotate objects in MR without any controller - the gesture *is* the coordinate frame.
 
 ---
 
@@ -28,21 +28,21 @@ AI 时代，MR（混合现实）把用户带进没有屏幕、没有鼠标、没
 
 ![guide_hands_02](guide_hands_02_xy.png)
 
-第二只手势映射到平面坐标系的**第一象限**：
+A second hand pose maps to the **first quadrant** of a plane coordinate system:
 
-| 手指 | 方向 | 角度 |
-|------|------|------|
-| 无名指 | **X** 轴（横向） | **0°** |
-| 中指 | 斜向 | **45°** |
-| 食指 | **Y** 轴（竖立） | **90°** |
+| Finger | Direction | Angle |
+|--------|-----------|-------|
+| Ring finger (无名指) | **X** axis (horizontal) | **0°** |
+| Middle finger (中指) | Diagonal | **45°** |
+| Index finger (食指) | **Y** axis (vertical) | **90°** |
 
-**为什么好用**：0° 到 90° 之间的扇形覆盖其中所有角度。手指抬到任意方向都是合法输入——AI 都能解析为确定指令，实现 **90 度内 100% 可操作**。没有死区、没有模糊区：手一扫，选择、瞄准、导航全覆盖。
+**Why it works:** the fan between 0° and 90° covers every angle in between. Any direction the user raises a finger to is a valid input - the AI resolves it to a definite command, giving **100% operability inside 90°**. No dead zones, no ambiguous zones: one sweep of the hand selects, aims, or navigates with full coverage.
 
 ---
 
 ## 小结 / Summary
 
-- **手势一 → 空间坐标**：三根手指 = X / Y / Z，一只手拿到完整 3D 控制。
-- **手势二 → 90 度内角度全覆盖**：0°–90° 扇形 = 100% 方向覆盖，零死角。
+- **Gesture One → Spatial Coordinates:** three fingers = X / Y / Z, full 3D control from one hand.
+- **Gesture Two → Angles within 90°:** 0°–90° fan = 100% directional coverage, zero dead zones.
 
-简单手势，完整操控——这就是 AI 时代 MR 的手势层。
+Simple poses. Complete control. That is the gesture layer of AI-era MR.
